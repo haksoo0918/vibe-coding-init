@@ -5,6 +5,15 @@
 
 ---
 
+## [1.7.3] - 2026-11-29
+### 변경됨
+- **문서 정합성 최종 보완**:
+  - `README.md` 및 `PRD.md` 디렉토리 트리에 `LICENSE`, `skills-lock.json` 반영
+  - `README.md` 클론 후 정리 팁에 `LICENSE` 수정/삭제 안내 추가
+  - `.agents/skills/vibe-workflow/SKILL.md`에 `rules/agent-execution.md` 표준 위임 템플릿 참조 링크 연결 및 `[.agents/skills/tdd]` 라벨 통일
+
+---
+
 ## [1.7.2] - 2026-11-20
 ### 추가됨
 - **MIT `LICENSE` 파일 추가**:
