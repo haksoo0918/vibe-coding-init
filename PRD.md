@@ -35,7 +35,9 @@ vibe-coding-init/
 ├── PRD.md                         # 본 프로젝트 제품 요구사항 정의서
 ├── README.md                      # 사람(개발자)을 위한 초기화 안내서 (Antigravity 기능 가이드 포함)
 ├── CHANGELOG.md                   # 프로젝트 버전 및 변경 이력 관리
+├── LICENSE                        # MIT 라이선스
 ├── .gitignore                     # Git 제외 설정 파일 (신규 프로젝트 복사 겸용)
+├── skills-lock.json               # 외부 설치 스킬 버전 잠금 파일 (`tdd` 등)
 ├── .agents/                       # Antigravity 표준 에이전트 스킬 저장소
 │   └── skills/                    # 세션 진입 시 자동 인식되는 프로젝트 스킬
 │       ├── vibe-workflow/         # 오케스트레이션 및 워크플로우 가이드 스킬

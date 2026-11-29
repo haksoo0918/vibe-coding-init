@@ -55,11 +55,11 @@ description: 바이브 코딩(Vibe Coding)의 안전하고 체계적인 진행�
 
 ### 4단계: 서브 에이전트 위임 TDD 구현 & 검증 (메인 & 서브 에이전트)
 - **메인 에이전트**:
-  - `invoke_subagent` 도구를 사용하여 서브 에이전트에게 작업을 위임합니다.
+  - [rules/agent-execution.md](../../../rules/agent-execution.md) 제3장의 표준 위임 프롬프트 템플릿에 맞춰 `invoke_subagent` 도구로 서브 에이전트에게 작업을 위임합니다.
   - 대규모 작업의 경우 `/teamwork` 명령어를 활용합니다.
   - **메인 에이전트는 소스 코드를 직접 수정하지 않습니다.**
 - **서브 에이전트**:
-  - **TDD 기본 준수 ([tdd 스킬](../tdd/SKILL.md))**: Seam 식별 ➔ 실패하는 테스트(**Red**) ➔ 통과하는 최소 구현(**Green**)을 한 번에 한 슬라이스씩 진행.
+  - **TDD 기본 준수 ([.agents/skills/tdd](../tdd/SKILL.md))**: Seam 식별 ➔ 실패하는 테스트(**Red**) ➔ 통과하는 최소 구현(**Green**)을 한 번에 한 슬라이스씩 진행.
   - **언어별 Lint 검증**: 지원되는 린터(ESLint, Biome, Stylelint, Ruff 등)를 실행하여 모든 오류를 해결.
   - 작업 결과를 메인 에이전트에게 명확히 보고.
 - **메인 에이전트의 검토 및 커밋**:

@@ -20,7 +20,9 @@ vibe-coding-init/
 ├── PRD.md                         # 본 저장소의 제품 요구사항 정의서
 ├── README.md                      # 사람(개발자)을 위한 프로젝트 안내서 (Antigravity 가이드 포함)
 ├── CHANGELOG.md                   # 프로젝트 버전 및 변경 이력 관리
+├── LICENSE                        # MIT 라이선스
 ├── .gitignore                     # Git 제외 설정 파일 (신규 프로젝트 복사 겸용)
+├── skills-lock.json               # 외부 설치 스킬 버전 잠금 파일 (`tdd` 등)
 ├── .agents/                       # Antigravity 표준 에이전트 스킬 저장소
 │   └── skills/                    # 세션 진입 시 자동 인식되는 프로젝트 스킬
 │       ├── vibe-workflow/         # 오케스트레이션 및 서브에이전트 위임 워크플로우 스킬
@@ -112,7 +114,7 @@ vibe-coding-init/
      Remove-Item -Recurse -Force .git, PRD.md, CHANGELOG.md, README.md
      ```
    > [!TIP]
-   > `PRD.md`와 `CHANGELOG.md`는 지워두면 첫 기획 및 릴리즈 시점에 에이전트가 규칙 문서의 표준 양식에 맞춰 자동으로 새로 생성합니다. `README.md`는 삭제 대신 새 프로젝트 소개로 내용을 비워 덮어써도 됩니다.
+   > `PRD.md`와 `CHANGELOG.md`는 지워두면 첫 기획 및 릴리즈 시점에 에이전트가 규칙 문서의 표준 양식에 맞춰 자동으로 새로 생성합니다. `README.md`는 삭제 대신 새 프로젝트 소개로 덮어써도 되며, `LICENSE`도 새 프로젝트 정책에 맞게 수정하거나 삭제하세요.
 
 3. 새 Git 저장소를 초기화하고 기본 브랜치(`main`, `dev`)를 구성합니다:
    ```bash
